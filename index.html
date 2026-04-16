@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Matrix Calculator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Пиксельный шрифт -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Matrix Calculator</h1>
+</section>
+
+<!-- ОБЪЯСНЕНИЕ -->
+<section class="about">
+  <h2>Что такое матрица?</h2>
+
+  <p>
+  Матрица — это таблица чисел, состоящая из строк и столбцов.
+  </p>
+
+  <pre>
+  1  2
+  3  4
+  </pre>
+
+  <p>
+  Это матрица 2×2.
+  </p>
+
+  <p>
+  Используется в программировании, играх, бизнесе и математике.
+  </p>
+
+  <p>
+  Основные операции:
+  </p>
+
+  <p>
+  Сложение — складываются элементы  
+  Умножение — строка умножается на столбец  
+  </p>
+
+</section>
+
+<!-- КАЛЬКУЛЯТОР -->
+<section class="calculator">
+
+  <h2>Калькулятор</h2>
+
+  <div class="inputs">
+    <textarea id="matrixA" placeholder="1 2; 3 4"></textarea>
+    <textarea id="matrixB" placeholder="5 6; 7 8"></textarea>
+  </div>
+
+  <div class="buttons">
+    <button onclick="addMatrices()">Сложение</button>
+    <button onclick="multiplyMatrices()">Умножение</button>
+  </div>
+
+  <div id="result"></div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 amdevelopersgroup. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

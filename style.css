@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #0f0f0f, #1a0033);
+  color: white;
+  font-family: 'Press Start 2P', cursive;
+  line-height: 1.8;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 28px;
+  background: linear-gradient(90deg, #00ff88, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ОБЩИЕ СЕКЦИИ */
+section {
+  padding: 60px 20px;
+}
+
+/* ABOUT */
+.about {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+.about h2 {
+  margin-bottom: 30px;
+}
+
+.about p {
+  margin-bottom: 20px;
+}
+
+pre {
+  background: black;
+  color: #00ff88;
+  padding: 15px;
+  margin: 20px 0;
+}
+
+/* КАЛЬКУЛЯТОР */
+.calculator {
+  text-align: center;
+}
+
+.calculator h2 {
+  margin-bottom: 40px;
+}
+
+.inputs {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+textarea {
+  width: 280px;
+  height: 140px;
+  background: black;
+  color: #00ff88;
+  border: 2px solid #00ff88;
+  padding: 10px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+}
+
+/* КНОПКИ */
+.buttons {
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  background: #00ff88;
+  color: black;
+  cursor: pointer;
+  font-family: 'Press Start 2P', cursive;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00cc66;
+}
+
+/* RESULT */
+#result {
+  margin-top: 20px;
+  color: #00ff88;
+  white-space: pre-line;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  background: black;
+  font-size: 10px;
+}
